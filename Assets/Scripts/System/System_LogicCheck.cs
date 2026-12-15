@@ -65,7 +65,7 @@ public class System_LogicCheck : MonoBehaviour {
     void Start()
     {
         //SetVariables();
-        Advertisement.Initialize(androidGameID, true);
+        //Advertisement.Initialize(androidGameID, true);
 
         dogHeadOrigin = DogHead.transform.position;
         dogBodyOrigin = DogBody.transform.localScale;

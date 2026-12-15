@@ -1,68 +1,183 @@
 fileFormatVersion: 2
 guid: 47f68b387b268409285490cbb1d3a86c
-timeCreated: 1587842996
-licenseType: Free
 TextureImporter:
-  fileIDToRecycleName:
-    21300000: TRUMP POOP FACE_0
-    21300002: TRUMP POOP FACE_1
-    21300004: TRUMP POOP FACE_2
-    21300006: TRUMP POOP FACE_3
-    21300008: TRUMP POOP FACE_4
-    21300010: TRUMP POOP FACE_5
-    21300012: TRUMP POOP FACE_6
-    21300014: TRUMP POOP FACE_7
-    21300016: TRUMP POOP FACE_8
-    21300018: TRUMP POOP FACE_9
-    21300020: TRUMP POOP FACE_10
-    21300022: TRUMP POOP FACE_11
-    21300024: TRUMP POOP FACE_12
-    21300026: TRUMP POOP FACE_13
-    21300028: TRUMP POOP FACE_14
-    21300030: TRUMP POOP FACE_15
-    21300032: TRUMP POOP FACE_16
-    21300034: TRUMP POOP FACE_17
-    21300036: TRUMP POOP FACE_18
-    21300038: TRUMP POOP FACE_19
-    21300040: TRUMP POOP FACE_20
-    21300042: TRUMP POOP FACE_21
-    21300044: TRUMP POOP FACE_22
-    21300046: TRUMP POOP FACE_23
-    21300048: TRUMP POOP FACE_24
-    21300050: TRUMP POOP FACE_25
-    21300052: TRUMP POOP FACE_26
-    21300054: TRUMP POOP FACE_27
-    21300056: TRUMP POOP FACE_28
-    21300058: TRUMP POOP FACE_29
-    21300060: TRUMP POOP FACE_30
-    21300062: TRUMP POOP FACE_31
-    21300064: TRUMP POOP FACE_32
-    21300066: TRUMP POOP FACE_33
-    21300068: TRUMP POOP FACE_34
-    21300070: TRUMP POOP FACE_35
-    21300072: TRUMP POOP FACE_36
-    21300074: TRUMP POOP FACE_37
-    21300076: TRUMP POOP FACE_38
-    21300078: TRUMP POOP FACE_39
-    21300080: TRUMP POOP FACE_40
-    21300082: TRUMP POOP FACE_41
-    21300084: TRUMP POOP FACE_42
-    21300086: TRUMP POOP FACE_43
-    21300088: TRUMP POOP FACE_44
-    21300090: TRUMP POOP FACE_45
-    21300092: TRUMP POOP FACE_46
-    21300094: TRUMP POOP FACE_47
-    21300096: TRUMP POOP FACE_48
-    21300098: TRUMP POOP FACE_49
-    21300100: TRUMP POOP FACE_50
-    21300102: TRUMP POOP FACE_51
-    21300104: TRUMP POOP FACE_52
-    21300106: TRUMP POOP FACE_53
-    21300108: TRUMP POOP FACE_54
-    21300110: TRUMP POOP FACE_55
-    21300112: TRUMP POOP FACE_56
-    21300114: TRUMP POOP FACE_57
-  serializedVersion: 4
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: TRUMP POOP FACE_0
+  - first:
+      213: 21300002
+    second: TRUMP POOP FACE_1
+  - first:
+      213: 21300004
+    second: TRUMP POOP FACE_2
+  - first:
+      213: 21300006
+    second: TRUMP POOP FACE_3
+  - first:
+      213: 21300008
+    second: TRUMP POOP FACE_4
+  - first:
+      213: 21300010
+    second: TRUMP POOP FACE_5
+  - first:
+      213: 21300012
+    second: TRUMP POOP FACE_6
+  - first:
+      213: 21300014
+    second: TRUMP POOP FACE_7
+  - first:
+      213: 21300016
+    second: TRUMP POOP FACE_8
+  - first:
+      213: 21300018
+    second: TRUMP POOP FACE_9
+  - first:
+      213: 21300020
+    second: TRUMP POOP FACE_10
+  - first:
+      213: 21300022
+    second: TRUMP POOP FACE_11
+  - first:
+      213: 21300024
+    second: TRUMP POOP FACE_12
+  - first:
+      213: 21300026
+    second: TRUMP POOP FACE_13
+  - first:
+      213: 21300028
+    second: TRUMP POOP FACE_14
+  - first:
+      213: 21300030
+    second: TRUMP POOP FACE_15
+  - first:
+      213: 21300032
+    second: TRUMP POOP FACE_16
+  - first:
+      213: 21300034
+    second: TRUMP POOP FACE_17
+  - first:
+      213: 21300036
+    second: TRUMP POOP FACE_18
+  - first:
+      213: 21300038
+    second: TRUMP POOP FACE_19
+  - first:
+      213: 21300040
+    second: TRUMP POOP FACE_20
+  - first:
+      213: 21300042
+    second: TRUMP POOP FACE_21
+  - first:
+      213: 21300044
+    second: TRUMP POOP FACE_22
+  - first:
+      213: 21300046
+    second: TRUMP POOP FACE_23
+  - first:
+      213: 21300048
+    second: TRUMP POOP FACE_24
+  - first:
+      213: 21300050
+    second: TRUMP POOP FACE_25
+  - first:
+      213: 21300052
+    second: TRUMP POOP FACE_26
+  - first:
+      213: 21300054
+    second: TRUMP POOP FACE_27
+  - first:
+      213: 21300056
+    second: TRUMP POOP FACE_28
+  - first:
+      213: 21300058
+    second: TRUMP POOP FACE_29
+  - first:
+      213: 21300060
+    second: TRUMP POOP FACE_30
+  - first:
+      213: 21300062
+    second: TRUMP POOP FACE_31
+  - first:
+      213: 21300064
+    second: TRUMP POOP FACE_32
+  - first:
+      213: 21300066
+    second: TRUMP POOP FACE_33
+  - first:
+      213: 21300068
+    second: TRUMP POOP FACE_34
+  - first:
+      213: 21300070
+    second: TRUMP POOP FACE_35
+  - first:
+      213: 21300072
+    second: TRUMP POOP FACE_36
+  - first:
+      213: 21300074
+    second: TRUMP POOP FACE_37
+  - first:
+      213: 21300076
+    second: TRUMP POOP FACE_38
+  - first:
+      213: 21300078
+    second: TRUMP POOP FACE_39
+  - first:
+      213: 21300080
+    second: TRUMP POOP FACE_40
+  - first:
+      213: 21300082
+    second: TRUMP POOP FACE_41
+  - first:
+      213: 21300084
+    second: TRUMP POOP FACE_42
+  - first:
+      213: 21300086
+    second: TRUMP POOP FACE_43
+  - first:
+      213: 21300088
+    second: TRUMP POOP FACE_44
+  - first:
+      213: 21300090
+    second: TRUMP POOP FACE_45
+  - first:
+      213: 21300092
+    second: TRUMP POOP FACE_46
+  - first:
+      213: 21300094
+    second: TRUMP POOP FACE_47
+  - first:
+      213: 21300096
+    second: TRUMP POOP FACE_48
+  - first:
+      213: 21300098
+    second: TRUMP POOP FACE_49
+  - first:
+      213: 21300100
+    second: TRUMP POOP FACE_50
+  - first:
+      213: 21300102
+    second: TRUMP POOP FACE_51
+  - first:
+      213: 21300104
+    second: TRUMP POOP FACE_52
+  - first:
+      213: 21300106
+    second: TRUMP POOP FACE_53
+  - first:
+      213: 21300108
+    second: TRUMP POOP FACE_54
+  - first:
+      213: 21300110
+    second: TRUMP POOP FACE_55
+  - first:
+      213: 21300112
+    second: TRUMP POOP FACE_56
+  - first:
+      213: 21300114
+    second: TRUMP POOP FACE_57
+  externalObjects: {}
+  serializedVersion: 11
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -70,6 +185,8 @@ TextureImporter:
     linearTexture: 0
     fadeOut: 0
     borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
     mipMapFadeDistanceStart: 1
     mipMapFadeDistanceEnd: 3
   bumpmap:
@@ -78,6 +195,10 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
   isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -85,10 +206,13 @@ TextureImporter:
   textureFormat: 1
   maxTextureSize: 2048
   textureSettings:
-    filterMode: -1
-    aniso: -1
-    mipBias: -1
-    wrapMode: 1
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -97,49 +221,71 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
   spriteTessellationDetail: -1
   textureType: 8
   textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
   platformSettings:
-  - buildTarget: DefaultTexturePlatform
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
-  - buildTarget: Standalone
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
     maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
-  - buildTarget: iPhone
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: iPhone
     maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
-  - buildTarget: Android
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
     maxTextureSize: 2048
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -155,7 +301,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 02305410000000000800000000000000
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_1
       rect:
@@ -168,7 +322,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 22305410000000000800000000000000
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_2
       rect:
@@ -181,7 +343,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 42305410000000000800000000000000
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_3
       rect:
@@ -194,7 +364,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 62305410000000000800000000000000
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_4
       rect:
@@ -207,7 +385,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 82305410000000000800000000000000
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_5
       rect:
@@ -220,7 +406,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a2305410000000000800000000000000
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_6
       rect:
@@ -233,7 +427,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c2305410000000000800000000000000
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_7
       rect:
@@ -246,7 +448,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e2305410000000000800000000000000
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_8
       rect:
@@ -259,7 +469,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 03305410000000000800000000000000
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_9
       rect:
@@ -272,7 +490,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 23305410000000000800000000000000
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_10
       rect:
@@ -285,7 +511,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 43305410000000000800000000000000
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_11
       rect:
@@ -298,7 +532,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 63305410000000000800000000000000
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_12
       rect:
@@ -311,7 +553,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 83305410000000000800000000000000
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_13
       rect:
@@ -324,7 +574,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a3305410000000000800000000000000
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_14
       rect:
@@ -337,7 +595,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c3305410000000000800000000000000
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_15
       rect:
@@ -350,7 +616,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e3305410000000000800000000000000
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_16
       rect:
@@ -363,7 +637,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 04305410000000000800000000000000
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_17
       rect:
@@ -376,7 +658,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 24305410000000000800000000000000
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_18
       rect:
@@ -389,7 +679,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 44305410000000000800000000000000
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_19
       rect:
@@ -402,7 +700,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 64305410000000000800000000000000
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_20
       rect:
@@ -415,7 +721,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 84305410000000000800000000000000
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_21
       rect:
@@ -428,7 +742,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a4305410000000000800000000000000
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_22
       rect:
@@ -441,7 +763,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c4305410000000000800000000000000
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_23
       rect:
@@ -454,7 +784,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e4305410000000000800000000000000
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_24
       rect:
@@ -467,7 +805,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 05305410000000000800000000000000
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_25
       rect:
@@ -480,7 +826,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 25305410000000000800000000000000
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_26
       rect:
@@ -493,7 +847,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 45305410000000000800000000000000
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_27
       rect:
@@ -506,7 +868,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 65305410000000000800000000000000
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_28
       rect:
@@ -519,7 +889,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 85305410000000000800000000000000
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_29
       rect:
@@ -532,7 +910,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a5305410000000000800000000000000
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_30
       rect:
@@ -545,7 +931,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c5305410000000000800000000000000
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_31
       rect:
@@ -558,7 +952,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e5305410000000000800000000000000
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_32
       rect:
@@ -571,7 +973,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 06305410000000000800000000000000
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_33
       rect:
@@ -584,7 +994,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 26305410000000000800000000000000
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_34
       rect:
@@ -597,7 +1015,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 46305410000000000800000000000000
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_35
       rect:
@@ -610,7 +1036,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 66305410000000000800000000000000
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_36
       rect:
@@ -623,7 +1057,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 86305410000000000800000000000000
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_37
       rect:
@@ -636,7 +1078,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a6305410000000000800000000000000
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_38
       rect:
@@ -649,7 +1099,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c6305410000000000800000000000000
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_39
       rect:
@@ -662,7 +1120,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e6305410000000000800000000000000
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_40
       rect:
@@ -675,7 +1141,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 07305410000000000800000000000000
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_41
       rect:
@@ -688,7 +1162,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 27305410000000000800000000000000
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_42
       rect:
@@ -701,7 +1183,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 47305410000000000800000000000000
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_43
       rect:
@@ -714,7 +1204,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 67305410000000000800000000000000
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_44
       rect:
@@ -727,7 +1225,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 87305410000000000800000000000000
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_45
       rect:
@@ -740,7 +1246,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a7305410000000000800000000000000
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_46
       rect:
@@ -753,7 +1267,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c7305410000000000800000000000000
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_47
       rect:
@@ -766,7 +1288,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e7305410000000000800000000000000
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_48
       rect:
@@ -779,7 +1309,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 08305410000000000800000000000000
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_49
       rect:
@@ -792,7 +1330,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 28305410000000000800000000000000
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_50
       rect:
@@ -805,7 +1351,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 48305410000000000800000000000000
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_51
       rect:
@@ -818,7 +1372,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 68305410000000000800000000000000
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_52
       rect:
@@ -831,7 +1393,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 88305410000000000800000000000000
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_53
       rect:
@@ -844,7 +1414,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: a8305410000000000800000000000000
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_54
       rect:
@@ -857,7 +1435,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: c8305410000000000800000000000000
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_55
       rect:
@@ -870,7 +1456,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: e8305410000000000800000000000000
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_56
       rect:
@@ -883,7 +1477,15 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 09305410000000000800000000000000
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     - serializedVersion: 2
       name: TRUMP POOP FACE_57
       rect:
@@ -896,9 +1498,87 @@ TextureImporter:
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
+      physicsShape: []
       tessellationDetail: 0
+      bones: []
+      spriteID: 29305410000000000800000000000000
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      TRUMP POOP FACE_13: 21300026
+      TRUMP POOP FACE_4: 21300008
+      TRUMP POOP FACE_21: 21300042
+      TRUMP POOP FACE_33: 21300066
+      TRUMP POOP FACE_19: 21300038
+      TRUMP POOP FACE_36: 21300072
+      TRUMP POOP FACE_54: 21300108
+      TRUMP POOP FACE_41: 21300082
+      TRUMP POOP FACE_1: 21300002
+      TRUMP POOP FACE_14: 21300028
+      TRUMP POOP FACE_17: 21300034
+      TRUMP POOP FACE_56: 21300112
+      TRUMP POOP FACE_44: 21300088
+      TRUMP POOP FACE_29: 21300058
+      TRUMP POOP FACE_9: 21300018
+      TRUMP POOP FACE_34: 21300068
+      TRUMP POOP FACE_20: 21300040
+      TRUMP POOP FACE_3: 21300006
+      TRUMP POOP FACE_51: 21300102
+      TRUMP POOP FACE_27: 21300054
+      TRUMP POOP FACE_24: 21300048
+      TRUMP POOP FACE_32: 21300064
+      TRUMP POOP FACE_38: 21300076
+      TRUMP POOP FACE_10: 21300020
+      TRUMP POOP FACE_31: 21300062
+      TRUMP POOP FACE_26: 21300052
+      TRUMP POOP FACE_35: 21300070
+      TRUMP POOP FACE_18: 21300036
+      TRUMP POOP FACE_0: 21300000
+      TRUMP POOP FACE_7: 21300014
+      TRUMP POOP FACE_49: 21300098
+      TRUMP POOP FACE_25: 21300050
+      TRUMP POOP FACE_52: 21300104
+      TRUMP POOP FACE_46: 21300092
+      TRUMP POOP FACE_42: 21300084
+      TRUMP POOP FACE_6: 21300012
+      TRUMP POOP FACE_30: 21300060
+      TRUMP POOP FACE_53: 21300106
+      TRUMP POOP FACE_48: 21300096
+      TRUMP POOP FACE_5: 21300010
+      TRUMP POOP FACE_37: 21300074
+      TRUMP POOP FACE_40: 21300080
+      TRUMP POOP FACE_47: 21300094
+      TRUMP POOP FACE_8: 21300016
+      TRUMP POOP FACE_12: 21300024
+      TRUMP POOP FACE_43: 21300086
+      TRUMP POOP FACE_45: 21300090
+      TRUMP POOP FACE_22: 21300044
+      TRUMP POOP FACE_39: 21300078
+      TRUMP POOP FACE_55: 21300110
+      TRUMP POOP FACE_2: 21300004
+      TRUMP POOP FACE_28: 21300056
+      TRUMP POOP FACE_50: 21300100
+      TRUMP POOP FACE_15: 21300030
+      TRUMP POOP FACE_11: 21300022
+      TRUMP POOP FACE_23: 21300046
+      TRUMP POOP FACE_16: 21300032
+      TRUMP POOP FACE_57: 21300114
   spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
