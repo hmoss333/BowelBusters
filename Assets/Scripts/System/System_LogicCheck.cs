@@ -101,7 +101,7 @@ public class System_LogicCheck : MonoBehaviour {
         //stretch dog body on X
         DogBodyAnimate(0.025f);
         //stretch dog tail on y
-        DogTailAnimate(0.5f);
+        DogTailAnimate(0.025f);
 
         healthNum.text = (checkAmount - 1).ToString();
 
