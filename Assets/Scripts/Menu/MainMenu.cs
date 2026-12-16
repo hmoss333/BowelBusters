@@ -21,12 +21,12 @@ public class MainMenu : MonoBehaviour {
     public Transform scoreBox;
     public Transform ironScoreBox;
 
-    public Transform loading;
-    //public Transform loading_ironMan;
+    public Transform loading_main;
+    public Transform loading_ironMan;
 
     public Transform mainButton;
     public Transform ironManButton;
-    //public Transform howToButton;
+    public Transform howToButton;
     public Transform creditButton;
     public Transform quitButton;
 
@@ -51,10 +51,11 @@ public class MainMenu : MonoBehaviour {
         ironScoreBox.gameObject.SetActive(true);
         mainButton.gameObject.SetActive(true);
         ironManButton.gameObject.SetActive(true);
-        //howToButton.gameObject.SetActive(true);
+        howToButton.gameObject.SetActive(true);
         creditButton.gameObject.SetActive(true);
         quitButton.gameObject.SetActive(true);
-        loading.gameObject.SetActive(false);
+        loading_main.gameObject.SetActive(false);
+        loading_ironMan.gameObject.SetActive(false);
 
         GUIOn = true;
     }
@@ -67,10 +68,11 @@ public class MainMenu : MonoBehaviour {
             ironScoreBox.gameObject.SetActive(true);
             mainButton.gameObject.SetActive(true);
             ironManButton.gameObject.SetActive(true);
-            //howToButton.gameObject.SetActive(true);
+            howToButton.gameObject.SetActive(true);
             creditButton.gameObject.SetActive(true);
             quitButton.gameObject.SetActive(true);
-            loading.gameObject.SetActive(false);
+            loading_main.gameObject.SetActive(false);
+            loading_ironMan.gameObject.SetActive(false);
         }
 
         else
@@ -79,7 +81,7 @@ public class MainMenu : MonoBehaviour {
             ironScoreBox.gameObject.SetActive(false);
             mainButton.gameObject.SetActive(false);
             ironManButton.gameObject.SetActive(false);
-            //howToButton.gameObject.SetActive(false);
+            howToButton.gameObject.SetActive(false);
             creditButton.gameObject.SetActive(false);
             quitButton.gameObject.SetActive(false);
         }
@@ -89,22 +91,22 @@ public class MainMenu : MonoBehaviour {
     {
         //Handheld.Vibrate();
         GUIOn = false;
-        loading.gameObject.SetActive(true);
-        SceneManager.LoadScene("Test");
+        loading_main.gameObject.SetActive(true);
+        SceneManager.LoadScene(1);
     }
 
     public void IronMan()
     {
         //Handheld.Vibrate();
         GUIOn = false;
-        loading.gameObject.SetActive(true);
+        loading_ironMan.gameObject.SetActive(true);
         SceneManager.LoadScene(2);
     }
 
     public void HowTo()
     {
         GUIOn = false;
-        loading.gameObject.SetActive(true);
+        loading_main.gameObject.SetActive(true);
         SceneManager.LoadScene(4);
     }
 
@@ -112,8 +114,8 @@ public class MainMenu : MonoBehaviour {
     {
         //Handheld.Vibrate();
         GUIOn = false;
-        loading.gameObject.SetActive(true);
-        SceneManager.LoadScene("Credits");
+        loading_main.gameObject.SetActive(true);
+        SceneManager.LoadScene(3);
     }
 
     public void Quit()

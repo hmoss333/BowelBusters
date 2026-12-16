@@ -60,10 +60,10 @@ public class System_Instantiator : MonoBehaviour {
         //else
         //    progressNum = 0;
 
-        //Debug.Log(poopNum);
-        //Debug.Log(maxPoopType);
-        //Debug.Log(createTime);
-        //Debug.Log(progressNum);
+        Debug.Log(poopNum);
+        Debug.Log(maxPoopType);
+        Debug.Log(createTime);
+        Debug.Log(progressNum);
 
         StartCoroutine(CreateFSM());
     }
@@ -98,6 +98,14 @@ public class System_Instantiator : MonoBehaviour {
 
         if (progressNum > 3 && !bossFight && GameObject.FindGameObjectsWithTag("Boss").Length == 0)
         {
+            //if !ironMan, then increase checkIamount++
+            if (!logicChecker.ironMan)
+            {
+                if (logicChecker.checkAmount < 4)
+                {
+                    logicChecker.checkAmount++;
+                }
+            }
             progressNum = 3;
         }
     }
@@ -125,6 +133,7 @@ public class System_Instantiator : MonoBehaviour {
         switch (progressNum)
         {
             case 0:
+                //2 slow poop
                 for (int i = 0; i < poopNum; i++)
                 {
                     poopChoice = poopArray[Random.Range(0, 1)];
@@ -135,6 +144,7 @@ public class System_Instantiator : MonoBehaviour {
                 }
                 break;
             case 1:
+                //2 fast poop
                 for (int i = 0; i < poopNum; i++)
                 {
                     poopChoice = poopArray[Random.Range(0, 1)];
@@ -144,6 +154,7 @@ public class System_Instantiator : MonoBehaviour {
                 }
                 break;
             case 2:
+                //3 fast poop
                 for (int i = 0; i < poopNum; i++)
                 {
                     poopChoice = poopArray[Random.Range(0, 1)];
@@ -163,18 +174,12 @@ public class System_Instantiator : MonoBehaviour {
                 }
                 break;
             case 4:
-                //boss fight
+                //add new poop type every iteration
                 if (bossFight)
                 {
-                    for (int i = 0; i < 3; i++)
-                    {
-                        poopChoice = bossPoopArray[Random.Range(0, bossPoopArray.Length)];
-                        GameObject clone;
-                        clone = Instantiate(poopChoice, poopChoice.transform.position, Quaternion.identity);
-                        clone.GetComponent<SpriteRenderer>().sortingOrder += i;
-                    }
+                    poopChoice = bossPoopArray[Random.Range(0, bossPoopArray.Length)];
+                    Instantiate(poopChoice, poopChoice.transform.position, Quaternion.identity);
                     bossFight = false;
-                    StartCoroutine(BossCheck());
                 }
                 break;
             default:
@@ -182,16 +187,6 @@ public class System_Instantiator : MonoBehaviour {
         }
 
         yield return new WaitForSeconds(createTime);        
-    }
-
-    IEnumerator BossCheck()
-    {
-        while (progressNum == 4)
-        {
-            yield return null;
-        }
-
-        logicChecker.checkAmount += 1;
     }
 
     IEnumerator STOP()

@@ -1,6 +1,5 @@
 ﻿using UnityEngine;
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using UnityEngine.Advertisements;
@@ -48,13 +47,11 @@ public class System_LogicCheck : MonoBehaviour {
 
     public Transform DogHead;
     public Transform DogBody;
-    public Transform[] DogTail;
+    public Transform DogTail;
 
     Vector2 dogHeadOrigin;
     Vector2 dogBodyOrigin;
-    //Vector2[] dogTailOrigin;
-    List<Vector2> dogTailOrigin = new List<Vector2>();
-    
+    Vector2 dogTailOrigin;
 
     public bool isPaused;
 
@@ -69,11 +66,7 @@ public class System_LogicCheck : MonoBehaviour {
 
         dogHeadOrigin = DogHead.transform.position;
         dogBodyOrigin = DogBody.transform.localScale;
-        //dogTailOrigin = DogTail.transform.position;
-        for (int i = 0; i < DogTail.Length; i++)
-        {
-            dogTailOrigin.Add(DogTail[i].position);
-        }
+        dogTailOrigin = DogTail.transform.position;
 
         //amountMissed = 0;
         //score = PlayerPrefs.GetInt("highscore");
@@ -89,7 +82,7 @@ public class System_LogicCheck : MonoBehaviour {
             healthBar.gameObject.SetActive(true);
             health1.gameObject.SetActive(true);
             healthNum.gameObject.SetActive(true);
-            checkAmount = 1;
+            checkAmount = 2;
         }
         else
         {
@@ -107,8 +100,8 @@ public class System_LogicCheck : MonoBehaviour {
         DogHeadAnimate(0.1f);
         //stretch dog body on X
         DogBodyAnimate(0.025f);
-        //rotate dog tail on y
-        DogTailAnimate(0.25f);
+        //stretch dog tail on y
+        DogTailAnimate(0.5f);
 
         healthNum.text = (checkAmount - 1).ToString();
 
@@ -136,6 +129,14 @@ public class System_LogicCheck : MonoBehaviour {
 
         if (lost)
         {
+            ////cover screen in poop smear PNG
+            //if (GameObject.FindGameObjectsWithTag("Poop").Length <= 0)
+            //{
+            //    //load player prefs
+            //    //change instantiator back to PLAY
+            //    //set lost to false
+            //}
+
             if (states == GAME_STATE.IDLE)
             {
                 //turn on main menu/you lose button
@@ -145,9 +146,10 @@ public class System_LogicCheck : MonoBehaviour {
 
         scoreGUI.text = score.ToString();
     }
-
     public void Missed(int num)
     {
+        //amountMissed += num;
+        //if (checkAmount > 1)
         if (states == GAME_STATE.PLAY)
             checkAmount--;
         states = GAME_STATE.LOSE;
@@ -156,7 +158,6 @@ public class System_LogicCheck : MonoBehaviour {
     public void Score(int num)
     {
         score += num;
-        
     }
 
     public int GetScore()
@@ -196,27 +197,39 @@ public class System_LogicCheck : MonoBehaviour {
     IEnumerator LOSE()
     {
         lost = true;
+        Debug.Log("fail");
+        //Handheld.Vibrate();
         if (!ironMan)
             instantiator.states = System_Instantiator.CREATE_STATE.STOP;
         else
             instantiatorChal.states = System_InstantiatorChal.CREATE_STATE.STOP;
+        //audioChecker.PlayMissedSound();
+        //yield return new WaitForSeconds(loseTime);
+        //lost = true;
+        //states = GAME_STATE.IDLE;
+        //if
+
         SetHighscore(score);
 
         if (GameObject.FindGameObjectsWithTag("Poop").Length != 0 || GameObject.FindGameObjectsWithTag("Boss").Length != 0)
         {
             screenEmpty = false;
-            //Debug.Log("still cleaning...");
+            Debug.Log("still cleaning...");
             yield return new WaitForSeconds(0);
         }
+
         else
         {
             screenEmpty = true;
+            Debug.Log("cleaned");
+            //amountMissed = 0;
             yield return new WaitForSeconds(loseTime);
 
             if (ironMan)
             {
                 //ShowAd();
                 states = GAME_STATE.IDLE;
+                //instantiator.states = System_Instantiator.CREATE_STATE.STOP;
                 instantiatorChal.states = System_InstantiatorChal.CREATE_STATE.STOP;
                 //reset stats to last checkpoint
             }
@@ -257,12 +270,7 @@ public class System_LogicCheck : MonoBehaviour {
     void DogTailAnimate(float floatStrength)
     {
         if (!isPaused)
-        {
-            for (int i = 0; i < DogTail.Length; i++)
-            {
-                DogTail[i].transform.Rotate(0, 0, (float)Mathf.Sin(Time.time) * floatStrength, Space.Self);
-            }
-        }
+            DogTail.transform.Rotate(0, 0, (float)Mathf.Sin(Time.time) * floatStrength, Space.Self);
     }
 
     public void SetVariables()

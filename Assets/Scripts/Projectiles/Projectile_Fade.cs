@@ -25,6 +25,7 @@ public class Projectile_Fade : Projectile_Parent {
             spRend.color = color;
             if (spRend.color.a <= 0.25f)
             {
+                Debug.Log("ded");
                 Die();
             }
         }
@@ -44,6 +45,7 @@ public class Projectile_Fade : Projectile_Parent {
 
     new void OnMouseDown()
     {
+        Debug.Log("hit");
         fading = true;
     }
 

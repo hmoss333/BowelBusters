@@ -5,7 +5,6 @@ public class Projectile_Parent : MonoBehaviour {
 
     public int health;
     public float speed;
-    bool pausedCheck;
 
     Vector3 target;
     Vector2 tempTarget;
@@ -14,6 +13,7 @@ public class Projectile_Parent : MonoBehaviour {
 
     Color baseColor;
     
+    // Use this for initialization
 	public void Start () {
         baseColor = GetComponent<Renderer>().material.color;
 
@@ -29,39 +29,54 @@ public class Projectile_Parent : MonoBehaviour {
         Quaternion q = Quaternion.AngleAxis(angle, Vector3.forward);
         transform.rotation = Quaternion.Slerp(transform.rotation, q, speed);
     }
-
-    private void OnBecameInvisible()
-    {
-        if (health > 0)
-        {
-            Vibration.Vibrate(25);
-            checker.GetComponent<System_LogicCheck>().Missed(1);
-        }
-        else
-        {
-            checker.GetComponent<System_LogicCheck>().Score(1);
-            checker.GetComponent<System_AudioCheck>().PlayDeathSound();
-        }
-        Destroy(gameObject);
-    }
-
-    public void Update () {
+	
+	// Update is called once per frame
+	public void Update () {
         transform.position += transform.right * Time.deltaTime * speed;
 
-        pausedCheck = !checker.GetComponent<System_Pause>().isPaused;
-        GetComponent<Collider2D>().enabled = pausedCheck;
-        GetComponent<Renderer>().enabled = pausedCheck;
+        Vector2 screenPosition = Camera.main.WorldToScreenPoint(transform.position);
+        if (screenPosition.y > Screen.height || screenPosition.y < 0)
+        {
+            //send message to System_LogicCheck
+            Vibration.Vibrate(25);
+            checker.GetComponent<System_LogicCheck>().Missed(1);
+            Destroy(this.gameObject);
+        }
+        else if (screenPosition.x > Screen.width || screenPosition.x < 0)
+        {
+            //send message to System_LogicCheck
+            Vibration.Vibrate(25);
+            checker.GetComponent<System_LogicCheck>().Missed(1);
+            Destroy(this.gameObject);
+        }
 
 
         if (checker.GetComponent<System_LogicCheck>().states != System_LogicCheck.GAME_STATE.PLAY)
         {
+            //Debug.Log("collider off");
             GetComponent<Collider2D>().enabled = false;
+        }
+
+        else
+        {
+            if (checker.GetComponent<System_Pause>().isPaused)
+            {
+                //if game is paused
+                GetComponent<Collider2D>().enabled = false;
+                GetComponent<Renderer>().enabled = false;
+            }
+            else
+            {
+                //if game is playing
+                GetComponent<Collider2D>().enabled = true;
+                GetComponent<Renderer>().enabled = true;
+            }
         }
     }
 
     public void OnMouseDown()
     {
-        //Debug.Log("hit");
+        Debug.Log("hit");
         Die();
     }
 
@@ -74,12 +89,14 @@ public class Projectile_Parent : MonoBehaviour {
 
     IEnumerator Flash (float flashTime)
     {
-        Renderer renderer = GetComponent<Renderer>();
-
-        renderer.material.color = Color.red;
+        GetComponent<Renderer>().material.color = Color.red;
         yield return new WaitForSeconds(flashTime);
-        renderer.material.color = baseColor;
+        GetComponent<Renderer>().material.color = baseColor;
         if (health <= 0)
-            Destroy(this.gameObject);
+        {
+            checker.GetComponent<System_LogicCheck>().Score(1);
+            checker.GetComponent<System_AudioCheck>().PlayDeathSound();
+            Destroy(gameObject);
+        }
     }
 }

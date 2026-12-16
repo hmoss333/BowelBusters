@@ -20,25 +20,25 @@ public class System_AudioCheck : MonoBehaviour {
 
     public void PlaySpawnSound()
     {
-        //Debug.Log("Play Spawn Sound");
+        Debug.Log("Play Spawn Sound");
         audio.PlayOneShot(spawnSound, volume);
     }
 
     public void PlayDeathSound()
     {
-        //Debug.Log("Play Death Sound");
+        Debug.Log("Play Death Sound");
         audio.PlayOneShot(deathSound, volume);
     }
 
     public void PlayMissedSound()
     {
-        //Debug.Log("Play Missed Sound");
+        Debug.Log("Play Missed Sound");
         audio.PlayOneShot(missedSound, volume);
     }
 
     public void PlayVictorySound()
     {
-        //Debug.Log("Play Victory Sound");
+        Debug.Log("Play Victory Sound");
         audio.PlayOneShot(victorySound, volume);
     }
 }

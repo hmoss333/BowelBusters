@@ -79,9 +79,9 @@ public class System_Pause : MonoBehaviour {
         mainMenuButton.gameObject.SetActive(false);
         splat.gameObject.SetActive(false);
         loading.gameObject.SetActive(true);
-        //if (logicCheck.ironMan)
-        //    SceneManager.LoadScene(2); //if challengeMode, go back to challenge mode scene
-        //else
+        if (logicCheck.ironMan)
+            SceneManager.LoadScene(2); //if challengeMode, go back to challenge mode scene
+        else
             SceneManager.LoadScene(0);
     }
 
